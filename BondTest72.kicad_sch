@@ -5687,16 +5687,6 @@
 		)
 		(uuid "40e62f6c-fcbf-4f9c-99fa-29825242f1a0")
 	)
-	(text "REMOVE R7 on PICO2 when enabling \nexternal reference!!"
-		(exclude_from_sim no)
-		(at 138.43 108.712 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "56cdb15a-8333-42dc-a1ce-9238582c5536")
-	)
 	(text "Current sources & COMx mapping"
 		(exclude_from_sim no)
 		(at 288.29 118.11 0)
@@ -5781,16 +5771,6 @@
 			)
 		)
 		(uuid "b2e39b83-5dcc-4cff-ab37-fd73a463d441")
-	)
-	(text "JP2: Set onboard 5V source - either from VSYS\nor directly from VBUS. Defaults to pico VSYS.\n"
-		(exclude_from_sim no)
-		(at 64.516 41.656 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b33c8055-7fb9-463c-9a2a-e50980d7682a")
 	)
 	(text "START"
 		(exclude_from_sim no)
@@ -15314,7 +15294,12 @@
 		)
 		(uuid "fc694bf6-cdab-49ea-9a3d-024818c47121")
 	)
-	(symbol
+	
+  (text "JP1: Set onboard 5V source - either from VSYS\nor directly from VBUS. Defaults to pico VSYS.\n"
+    (at 64.516 41.656 0)
+    (effects (font (size 1.27 1.27)))
+    (uuid "677ea1ab-cdaf-4070-b9f5-e7a08b95d8a1")
+  )(symbol
 		(lib_id "power:+3.3V")
 		(at 374.65 182.88 0)
 		(unit 1)
@@ -19575,7 +19560,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RaspberryPi_Pico"
+		(property "Value" "RaspberryPi_Pico2"
 			(at 68.1833 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19597,7 +19582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
+		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf"
 			(at 66.04 156.21 0)
 			(hide yes)
 			(show_name no)

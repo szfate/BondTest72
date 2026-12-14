@@ -1,5 +1,5 @@
 Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet,Part Number
-A1,1,RaspberryPi_Pico,,,,Module:RaspberryPi_Pico_Common_Unspecified,https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf,C41407547
+A1,1,RaspberryPi_Pico2,,,,Module:RaspberryPi_Pico_Common_Unspecified,https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf,C41407547
 "C20,C21,C22,C23,C24,C25,C39,C45,C46,C48,C49",11,100n,,,,Capacitor_SMD:C_0201_0603Metric,,C76939
 "C40,C41",2,1u,,,,Capacitor_SMD:C_0201_0603Metric,,C170153
 "C42,C43,C44",3,10u,,,,Capacitor_SMD:C_1206_3216Metric,,C9807

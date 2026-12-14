@@ -7,3 +7,5 @@
 # VS Code
 .history/
 gerbers/
+
+*.DS_Store
